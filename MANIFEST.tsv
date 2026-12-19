@@ -1,0 +1,61 @@
+file	source
+Figure_2/a_projected_TDM_squared.dat	MoSe2\namd-reslt\namd-resutl-mose2new.opju / strengthdat1
+Figure_2/b_energy_level_segments.dat	MoSe2\namd-reslt\namd-resutl-mose2new.opju / energylevel1
+Figure_3/with_LRExc_MoSe2_100K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/with_LRExc/MoSe2_100K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_3/with_LRExc_MoSe2_200K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/with_LRExc/MoSe2_200K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_3/with_LRExc_MoSe2_300K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/with_LRExc/MoSe2_300K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_3/without_LRExc_MoSe2_100K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/without_LRExc/MoSe2_100K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_3/without_LRExc_MoSe2_200K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/without_LRExc/MoSe2_200K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_3/without_LRExc_MoSe2_300K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/without_LRExc/MoSe2_300K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_4/with_LRExc_MoSe2_100K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\with_LRExc\out\data\MoSe2_100K_LCP_out.tsv
+Figure_4/with_LRExc_MoSe2_100K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\with_LRExc\out\data\MoSe2_100K_RCP_out.tsv
+Figure_4/with_LRExc_MoSe2_200K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\with_LRExc\out\data\MoSe2_200K_LCP_out.tsv
+Figure_4/with_LRExc_MoSe2_200K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\with_LRExc\out\data\MoSe2_200K_RCP_out.tsv
+Figure_4/with_LRExc_MoSe2_300K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\with_LRExc\out\data\MoSe2_300K_LCP_out.tsv
+Figure_4/with_LRExc_MoSe2_300K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\with_LRExc\out\data\MoSe2_300K_RCP_out.tsv
+Figure_5/a_MoSe2.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\matched_LRExc_flux_corrected_4ps_20261002\matched_summary_4ps.csv
+Figure_5/b_MoS2.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\matched_LRExc_flux_corrected_4ps_20261002\matched_summary_4ps.csv
+Figure_S1/a_MoS2_BSE_mesh.dat	gw-bse\MoS2\band_projection.csv
+Figure_S1/a_MoS2_SOC_bands_and_BSE_weights.dat	gw-bse\MoS2/band_vasprun.xml + gw-bse\MoS2\projected_band_path.csv + gw-bse\MoS2\band_projection.csv; gw-bse/plot_true_projected_bands.py
+Figure_S1/b_MoSe2_BSE_mesh.dat	gw-bse\MoSe2\band_projection.csv
+Figure_S1/b_MoSe2_SOC_bands_and_BSE_weights.dat	gw-bse\MoSe2/band_vasprun.xml + gw-bse\MoSe2\projected_band_path.csv + gw-bse\MoSe2\band_projection.csv; gw-bse/plot_true_projected_bands.py
+Figure_S3/a_projected_TDM_squared.dat	MoS2\namd-reslt\new\namd-resutl-mos2-new2.opju / strengthdat1
+Figure_S3/b_energy_level_segments.dat	MoS2\namd-reslt\new\namd-resutl-mos2-new2.opju / energylevel1
+Figure_S4/with_LRExc_MoS2_100K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/with_LRExc/MoS2_100K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_S4/with_LRExc_MoS2_200K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/with_LRExc/MoS2_200K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_S4/with_LRExc_MoS2_300K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/with_LRExc/MoS2_300K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_S4/without_LRExc_MoS2_100K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/without_LRExc/MoS2_100K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_S4/without_LRExc_MoS2_200K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/without_LRExc/MoS2_200K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_S4/without_LRExc_MoS2_300K_bare.dat	outputs/lrexc_flux_corrected_production_20261002/completed/results/without_LRExc/MoS2_300K_bare/averages.npz / out, ordered by prepared labels: SE5 SE8 SE1 SE4 SE6 SE2 SE7 SE3
+Figure_S5/with_LRExc_MoS2_100K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\with_LRExc\out\data\MoS2_100K_LCP_out.tsv
+Figure_S5/with_LRExc_MoS2_100K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\with_LRExc\out\data\MoS2_100K_RCP_out.tsv
+Figure_S5/with_LRExc_MoS2_200K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\with_LRExc\out\data\MoS2_200K_LCP_out.tsv
+Figure_S5/with_LRExc_MoS2_200K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\with_LRExc\out\data\MoS2_200K_RCP_out.tsv
+Figure_S5/with_LRExc_MoS2_300K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\with_LRExc\out\data\MoS2_300K_LCP_out.tsv
+Figure_S5/with_LRExc_MoS2_300K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\with_LRExc\out\data\MoS2_300K_RCP_out.tsv
+Figure_S6/a_LCP_100K.dat	MoSe2\100K\polariton-generate\TDM-ENV\LCP\without-j\Mos2-100K-LCP-nac-average_matrix_eV.txt
+Figure_S6/a_LCP_200K.dat	MoSe2\200K\polariton-generate\TDM-ENV\LCP\without-j\Mose2-200K-LCP-nac-average_matrix_eV.txt
+Figure_S6/a_LCP_300K.dat	MoSe2\300K\polariton-generate\TDM-ENV\LCP\without-j\Mose2-300K-LCP-nac-average_matrix_eV.txt
+Figure_S6/b_RCP_100K.dat	MoSe2\100K\polariton-generate\TDM-ENV\RCP\without-j\Mose2-100K-RCP-nac-average_matrix_eV.txt
+Figure_S6/b_RCP_200K.dat	MoSe2\200K\polariton-generate\TDM-ENV\RCP\without-j\Mose2-200K-RCP-nac-average_matrix_eV.txt
+Figure_S6/b_RCP_300K.dat	MoSe2\300K\polariton-generate\TDM-ENV\RCP\without-j\Mose2-300K-RCP-nac-average_matrix_eV.txt
+Figure_S7/a_LCP_100K.dat	MoS2\100K\polariton-generate\TDM-ENV\LCP\without-j\Mos2-100K-LCP-nac-average_matrix_eV.txt
+Figure_S7/a_LCP_200K.dat	MoS2\200K\polariton-generate\TDM-ENV\LCP\without-j\Mos2-200K-LCP-nac-average_matrix_eV.txt
+Figure_S7/a_LCP_300K.dat	MoS2\300K\polariton-generate\TDM-ENV\LCP\without-j\Mos2-300K-LCP-nac-average_matrix_eV.txt
+Figure_S7/b_RCP_100K.dat	MoS2\100K\polariton-generate\TDM-ENV\RCP\without-j\Mos2-100K-RCP-nac-average_matrix_eV.txt
+Figure_S7/b_RCP_200K.dat	MoS2\200K\polariton-generate\TDM-ENV\RCP\without-j\Mos2-200K-RCP-nac-average_matrix_eV.txt
+Figure_S7/b_RCP_300K.dat	MoS2\300K\polariton-generate\TDM-ENV\RCP\without-j\Mos2-300K-RCP-nac-average_matrix_eV.txt
+Figure_S8/without_LRExc_MoSe2_100K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\without_LRExc\out\data\MoSe2_100K_LCP_out.tsv
+Figure_S8/without_LRExc_MoSe2_100K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\without_LRExc\out\data\MoSe2_100K_RCP_out.tsv
+Figure_S8/without_LRExc_MoSe2_200K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\without_LRExc\out\data\MoSe2_200K_LCP_out.tsv
+Figure_S8/without_LRExc_MoSe2_200K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\without_LRExc\out\data\MoSe2_200K_RCP_out.tsv
+Figure_S8/without_LRExc_MoSe2_300K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\without_LRExc\out\data\MoSe2_300K_LCP_out.tsv
+Figure_S8/without_LRExc_MoSe2_300K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoSe2\without_LRExc\out\data\MoSe2_300K_RCP_out.tsv
+Figure_S9/without_LRExc_MoS2_100K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\without_LRExc\out\data\MoS2_100K_LCP_out.tsv
+Figure_S9/without_LRExc_MoS2_100K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\without_LRExc\out\data\MoS2_100K_RCP_out.tsv
+Figure_S9/without_LRExc_MoS2_200K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\without_LRExc\out\data\MoS2_200K_LCP_out.tsv
+Figure_S9/without_LRExc_MoS2_200K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\without_LRExc\out\data\MoS2_200K_RCP_out.tsv
+Figure_S9/without_LRExc_MoS2_300K_LCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\without_LRExc\out\data\MoS2_300K_LCP_out.tsv
+Figure_S9/without_LRExc_MoS2_300K_RCP.dat	namd-result-pyxaid\collected_resultsnew\origin-绘图\LRExc_origin_20261002\MoS2\without_LRExc\out\data\MoS2_300K_RCP_out.tsv
+Simulation_example/MoSe2_100K_LCP.npz	outputs\lrexc_flux_corrected_production_20261002\prepared\MoSe2_100K_LCP.npz
+Simulation_example/run_fssh.py	Readable edition of outputs\lrexc_flux_corrected_production_20261002\completed\run_fssh.py
